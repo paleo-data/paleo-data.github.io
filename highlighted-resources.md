@@ -11,4 +11,4 @@ sidebar:
   expanded: [highlighted-resources]
 ---
 
-<img style="float: center; margin: 0px 0px 0px 0px;" width="90%" src="/assets/images/splash-highlighted-resources.svg" alt="Diagram showing the relationship of this section of the site to the other navigation sections.">
+<img style="float: center; margin: 0px 0px 0px 0px;" width="90%" src="{{ '/assets/images/splash-highlighted-resources.svg' | relative_url }}" alt="Diagram showing the relationship of this section of the site to the other navigation sections.">

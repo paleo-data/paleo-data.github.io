@@ -10,7 +10,7 @@ last_modified_at: 2026-08-07
 ---
 
 {: .notice--tip}
-If you are unfamiliar with Symbiota, consider reviewing this [resource page](/highlighted-resources/symbiota) and this [tutorial](/tutorials/pdp-orientation) about the Paleo Data Portal, which is an example of a Symbiota portal created for managing fossil specimen data.
+If you are unfamiliar with Symbiota, consider reviewing this [resource page]({{ '/highlighted-resources/symbiota' | relative_url }}) and this [tutorial]({{ '/tutorials/pdp-orientation' | relative_url }}) about the Paleo Data Portal, which is an example of a Symbiota portal created for managing fossil specimen data.
 
 ## Learn how to access key features in Symbiota
 {% include resource_link filename='symbiota.yml' %} is a low-barrier-to-entry data mobilization platform for fossil collections, and you can get started easily. The following presentation provides an overview of Symbiota's most essential features used to access, manage, and publish fossil specimen data. More comprehensive documentation is available in {% include resource_link filename='symbiota-documentation.yml' %}.
@@ -20,10 +20,10 @@ If you are unfamiliar with Symbiota, consider reviewing this [resource page](/hi
 ## Next steps
 
 ### 1) Learn how to manage specimen data using Symbiota
-Carefully review [this guide](/how-to-guides/manage-data-about-specimens-using-symbiota) before contributing fossil specimen data to a Symbiota portal. 
+Carefully review [this guide]({{ '/how-to-guides/manage-data-about-specimens-using-symbiota' | relative_url }}) before contributing fossil specimen data to a Symbiota portal. 
 
 {: .notice--tip }
-If you maintain existing digital catalog records in a spreadsheet, this information can be imported into Symbiota. Data providers should review the [data formatting guide](/how-to-guides/manage-data-about-specimens-using-symbiota#bulk-data-import) prior to ingesting fossil specimen records into Symbiota. 
+If you maintain existing digital catalog records in a spreadsheet, this information can be imported into Symbiota. Data providers should review the [data formatting guide]({{ '/how-to-guides/manage-data-about-specimens-using-symbiota#bulk-data-import' | relative_url }}) prior to ingesting fossil specimen records into Symbiota. 
 
 ### 2) Develop a digitization workflow
-Once oriented to Symbiota's key features and requirements for managing fossil specimen data, [this guide](/how-to-guides/develop-a-digitization-workflow-in-symbiota) will help you develop a strategy for digitizing your fossil specimens using a Symbiota portal.
+Once oriented to Symbiota's key features and requirements for managing fossil specimen data, [this guide]({{ '/how-to-guides/develop-a-digitization-workflow-in-symbiota' | relative_url }}) will help you develop a strategy for digitizing your fossil specimens using a Symbiota portal.

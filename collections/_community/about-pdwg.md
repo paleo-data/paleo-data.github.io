@@ -6,13 +6,13 @@ contributors: [Erica Krimmel, Talia Karim, Lindsay Walker]
 last_modified_at: 2026-08-18
 ---
 
-This website is brought to you by the Paleo Data Working Group (PDWG, pronounced "pidwig"), which is a community of practice centered around collections-based paleo and informatics professionals. PDWG was launched in May 2020 as a driving force for broader conversations about paleontological data standards and integration of fossil data into larger data ecosystems. We formed as a result of a decade of increasing collaboration between paleontology professionals digitizing their collections, including as part of an earlier [Paleo Digitization Working Group](https://www.idigbio.org/wiki/index.php/Paleo_Digitization_Working_Group) hosted by iDigBio. Current activities include regular "[happy hour](/community/pdwg-happy-hours)" meetings, [workshops](/community/events), community outreach, and engagement with parallel groups and processes. We also maintain a community pipeline for carrying conversation through to documentation and guidelines, such as the content curated in this knowledge hub.
+This website is brought to you by the Paleo Data Working Group (PDWG, pronounced "pidwig"), which is a community of practice centered around collections-based paleo and informatics professionals. PDWG was launched in May 2020 as a driving force for broader conversations about paleontological data standards and integration of fossil data into larger data ecosystems. We formed as a result of a decade of increasing collaboration between paleontology professionals digitizing their collections, including as part of an earlier [Paleo Digitization Working Group](https://www.idigbio.org/wiki/index.php/Paleo_Digitization_Working_Group) hosted by iDigBio. Current activities include regular "[happy hour]({{ '/community/pdwg-happy-hours' | relative_url }})" meetings, [workshops]({{ '/community/events' | relative_url }}), community outreach, and engagement with parallel groups and processes. We also maintain a community pipeline for carrying conversation through to documentation and guidelines, such as the content curated in this knowledge hub.
 
 ## Organization
 
 PDWG strives for low organizational overhead. That said, the following groups keep this community alive and functioning. See who belongs to each group in the list of people involved, below.
 
-The **Organizing Team** is composed of 3-5 members who volunteer to commit to leading the working group for at least a year and who meet regularly (approximately monthly). This group sets the vision and strategy for PDWG. They also coordinate and host [happy hours](/community/pdwg-happy-hours), and manage access to shared communication platforms including the Google Group, Slack Workspace, and Google Drive. Contact the Organizing Team at {% include email.html id="A" %}.
+The **Organizing Team** is composed of 3-5 members who volunteer to commit to leading the working group for at least a year and who meet regularly (approximately monthly). This group sets the vision and strategy for PDWG. They also coordinate and host [happy hours]({{ '/community/pdwg-happy-hours' | relative_url }}), and manage access to shared communication platforms including the Google Group, Slack Workspace, and Google Drive. Contact the Organizing Team at {% include email.html id="A" %}.
 
 The **Knowledge Hub Editorial Board** is composed of 3-5 members who set style guides and procedures for content contributions to the Paleo Data Knowledge Hub (this site). They manage the process of integrating community content, and may also generate content themselves. Contact the Knowledge Hub Editorial Board on [GitHub](https://github.com/orgs/paleo-data/teams/knowledge-hub-editorial-board).
 
@@ -20,10 +20,10 @@ The **Paleo Data Portal Steering Committee** is composed of 2-3 members who acti
 
 ## Get involved
 
-Any and all paleontology collections (or allied) professionals are encouraged to participate in PDWG! We follow [these community norms](/community/norms), including acting and interacting in ways that contribute to an open, welcoming, and diverse community.
+Any and all paleontology collections (or allied) professionals are encouraged to participate in PDWG! We follow [these community norms]({{ '/community/norms' | relative_url }}), including acting and interacting in ways that contribute to an open, welcoming, and diverse community.
 
 {: .notice--tip }
-**Quick start!** Show up to a [happy hour](/community/pdwg-happy-hours) meeting, say hi in our [Slack workspace](https://paleo-data.slack.com/), and/or request to join our [Google Group](https://groups.google.com/g/paleo-data/about).
+**Quick start!** Show up to a [happy hour]({{ '/community/pdwg-happy-hours' | relative_url }}) meeting, say hi in our [Slack workspace](https://paleo-data.slack.com/), and/or request to join our [Google Group](https://groups.google.com/g/paleo-data/about).
 
 As a community of practice, we regularly use the following tools:
 

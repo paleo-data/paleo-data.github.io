@@ -11,4 +11,4 @@ sidebar:
   expanded: [tutorials]
 ---
 
-<img style="float: center; margin: 0px 0px 0px 0px;" width="90%" src="/assets/images/splash-tutorials.svg" alt="Diagram showing the relationship of this navigation section on this website to the others.">
+<img style="float: center; margin: 0px 0px 0px 0px;" width="90%" src="{{ '/assets/images/splash-tutorials.svg' | relative_url }}" alt="Diagram showing the relationship of this navigation section on this website to the others.">
