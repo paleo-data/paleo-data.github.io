@@ -18,9 +18,13 @@ GEM
       logger
     faraday-net_http (3.4.0)
       net-http (>= 0.5.0)
+    ffi (1.17.1-arm64-darwin)
     ffi (1.17.1-x64-mingw-ucrt)
     ffi (1.17.1-x86_64-linux-gnu)
     forwardable-extended (2.6.0)
+    google-protobuf (4.29.3-arm64-darwin)
+      bigdecimal
+      rake (>= 13)
     google-protobuf (4.29.3-x64-mingw-ucrt)
       bigdecimal
       rake (>= 13)
@@ -92,6 +96,8 @@ GEM
     rexml (3.4.0)
     rouge (4.5.1)
     safe_yaml (1.0.5)
+    sass-embedded (1.83.4-arm64-darwin)
+      google-protobuf (~> 4.29)
     sass-embedded (1.83.4-x64-mingw-ucrt)
       google-protobuf (~> 4.29)
     sass-embedded (1.83.4-x86_64-linux-gnu)
@@ -106,6 +112,7 @@ GEM
     webrick (1.9.1)
 
 PLATFORMS
+  arm64-darwin-20
   x64-mingw-ucrt
   x86_64-linux-gnu
 
