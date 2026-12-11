@@ -106,7 +106,7 @@ GBIF maintains [an additional list](https://www.gbif.org/data-quality-requiremen
 ### Example records
 Fossil specimens present many scenarios that can be challenging to translate into informative catalog records. The following example records are intended to illustrate how to represent fossil specimen data using Symbiota. These records are expected to evolve as best practices for managing and publishing fossil specimen data are formalized.
 
-Some of the following records include redacted data (images and locality details); please contact [PaleoDataWG@gmail.com](mailto:PaleoDataWG@gmail.com) if you require more information about these records. Additionally, for ease of reference, these examples are organized by collection sub-discipline (e.g., "IP" = Invert Paleo, "VP" = Vert Paleo, etc.); however, many of these examples will apply across collection categories.
+Some of the following records include redacted data (images and locality details); please contact {% include email.html %} if you require more information about these records. Additionally, for ease of reference, these examples are organized by collection sub-discipline (e.g., "IP" = Invert Paleo, "VP" = Vert Paleo, etc.); however, many of these examples will apply across collection categories.
 
 |Category|Example Record Description                                                                    |Record |
 |--------|----------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------|

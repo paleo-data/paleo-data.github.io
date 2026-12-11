@@ -36,7 +36,7 @@ Examples of inappropriate conduct include:
 These norms apply within all PDWG community spaces and related interactions, including but not limited to in-person events (e.g. conference meet-ups, workshops), virtual meetings (e.g. Happy Hours), asynchronous communication platforms (e.g. Slack, Google Groups), and shared workspaces (e.g. Google Drive, GitHub). 
 
 ## Recourse
-If you have an experience at odds with these norms, you may seek resolution by contacting the <a href="{{ '/community/about-pdwg' | relative_url }}">PDWG Organizing Team</a> at paleodatawg@gmail.com. To the extent feasible, the Organizing Team will take appropriate and fair action in response to any behavior that they deem inappropriate, threatening, offensive, or harmful. The Organizing Team has the right and responsibility to remove, edit, or reject comments, commits, code, wiki edits, issues, and other contributions that are not aligned with the PDWG Community Norms.
+If you have an experience at odds with these norms, you may seek resolution by contacting the <a href="{{ '/community/about-pdwg' | relative_url }}">PDWG Organizing Team</a> at {% include email.html %}. To the extent feasible, the Organizing Team will take appropriate and fair action in response to any behavior that they deem inappropriate, threatening, offensive, or harmful. The Organizing Team has the right and responsibility to remove, edit, or reject comments, commits, code, wiki edits, issues, and other contributions that are not aligned with the PDWG Community Norms.
 
 ## Attribution
 
