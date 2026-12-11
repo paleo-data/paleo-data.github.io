@@ -47,6 +47,6 @@ If your specimen data are not showing up, you can fix this by adding the URL for
 
 ## Add details via collection descriptors
 
-Collection descriptors are meant to share structured information about collections, such as that which might be [captured in a collection inventory](/how-to-guides/capture-inventory-data). This type of information might be particularly relevant to share via GRSciColl for collections that aren’t fully digitized and/or where specimen records aren’t available online. Learn more about [how GRSciColl can help make this type of data discoverable](https://data-blog.gbif.org/post/grscicoll-collection-descriptors), and see an example of [an herbarium with robust collection descriptor data](https://scientific-collections.gbif.org/collection/6416a67f-3c3e-495c-8998-568f64249178).
+Collection descriptors are meant to share structured information about collections, such as that which might be [captured in a collection inventory]({{ '/how-to-guides/capture-inventory-data' | relative_url }}). This type of information might be particularly relevant to share via GRSciColl for collections that aren’t fully digitized and/or where specimen records aren’t available online. Learn more about [how GRSciColl can help make this type of data discoverable](https://data-blog.gbif.org/post/grscicoll-collection-descriptors), and see an example of [an herbarium with robust collection descriptor data](https://scientific-collections.gbif.org/collection/6416a67f-3c3e-495c-8998-568f64249178).
 
 {% include resource_list topics='grscicoll' %}
