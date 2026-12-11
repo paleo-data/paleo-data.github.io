@@ -1,12 +1,23 @@
 name: pdh
 channels:
-- conda-forge
-- default
+  - conda-forge
+  - defaults
 dependencies:
-- python>=3.10
-- beautifulsoup4
-- html5lib
-- pandas
-- pyyaml
-- requests
-- unidecode
+  # Python stack
+  - python>=3.10
+  - beautifulsoup4
+  - html5lib
+  - pandas
+  - pyyaml
+  - requests
+  - unidecode
+
+  # Ruby stack
+  - ruby=3.2          # stable Ruby
+  - pkg-config        # helps gems find libraries like OpenSSL
+  - clangxx           # C++ compiler for native gems
+  - clang             # C compiler
+  - make              # needed for building extensions
+  - libffi            # dependency for some gems
+  - openssl           # for eventmachine and other SSL-enabled gems
+  - zlib              # common dependency
