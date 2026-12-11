@@ -1,6 +1,6 @@
 # Paleo Data Knowledge Hub
 
-This repository contains files for the [Paleo Data Knowledge Hub](https://paleo-data.github.io/knowledge-hub) website, which is a [Jekyll](https://jekyllrb.com/) site hosted by [GitHub Pages](https://pages.github.com/) and using the [Minimal Mistakes theme](https://github.com/mmistakes/minimal-mistakes).
+This repository contains files for the [Paleo Data Knowledge Hub](https://paleo-data.github.io) website, which is a [Jekyll](https://jekyllrb.com/) site hosted by [GitHub Pages](https://pages.github.com/) and using the [Minimal Mistakes theme](https://github.com/mmistakes/minimal-mistakes).
 
 > [!IMPORTANT]  
 > _This readme describes the technical process for contributing, and is complemented by [this TBD description of the accompanying social process](), as well as [this TBD content style guide]()_.
@@ -51,7 +51,7 @@ The front matter should include:
 - The `title` of the page
 - Associated `topics` formatted as a list that is comma-delimited within square brackets. Topics must come from [this TBD site-wide list]().
 - The publication `status` of the page. Pages with `status: published` are considered complete. Pages with any other value will include a visual warning that the
-  page is still in draft form, and will not appear in the site navigation. Draft pages can still be viewed on the site by entering the direct URL, e.g. "https://paleo-data.github.io/knowledge-hub/how-to-guides/capture-inventory-data" for a file named `capture-inventory-data.md` in the how-to guides collection.
+  page is still in draft form, and will not appear in the site navigation. Draft pages can still be viewed on the site by entering the direct URL, e.g. "https://paleo-data.github.io/how-to-guides/capture-inventory-data" for a file named `capture-inventory-data.md` in the how-to guides collection.
 - A list of `contributors` comma-delimited within square brackets. Contributors include any individuals who have added or edited content to the page. This list is comprehensive, i.e. names should only be added, never deleted.
 - A `last_modified_at` date, formatted as `YYYY-MM-DD`. For new pages, this should be the date the file was created.
 
@@ -166,34 +166,37 @@ Note that files created during the build process are not committed to GitHub. Th
 
 ### Do initial setup
 
-Building the site locally requires that the following three applications are installed:
+Building the site locally requires that the following two applications are installed:
 
 - [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 - [MiniForge](https://github.com/conda-forge/miniforge) (under Install)
-- [Ruby](https://www.ruby-lang.org/en/downloads) (under Ways of Installing Ruby)
 
-Once those applications are installed, you can [fork this repository](https://github.com/paleo-data/knowledge-hub/fork), then clone the fork to your system:
+MiniForge sets up a conda environment that includes both the Python and Ruby tools needed to build the site, so you don't need to install Ruby separately.
+
+Once those applications are installed, you can [fork this repository](https://github.com/paleo-data/paleo-data.github.io/fork), then clone the fork to your system:
 
 ```
-git clone https://github.com/{username}/knowledge-hub
+git clone https://github.com/{username}/paleo-data.github.io
 ```
 
 Navigate to the directory you just created:
 
 ```
-cd path/to/knowledge-hub
+cd path/to/paleo-data.github.io
 ```
 
-Set up the Python environment:
+Set up the conda environment:
 
 ```
-mamba create -f environment.yml
+mamba env create -f environment.yml
 ```
 
-Set up Jekyll:
+Activate the environment and install Jekyll and the other Ruby gems listed in `Gemfile.lock`:
 
 ```
-gem install bundler jekyll
+mamba activate pdh
+gem install bundler
+bundle install
 ```
 
 ### Build the site locally
@@ -202,7 +205,7 @@ Open the command prompt and run the following commands to activate the environme
 
 ```
 mamba activate pdh
-cd path/to/knowledge-hub
+cd path/to/paleo-data.github.io
 ```
 
 To build the site and launch Jekyll, run the following commands in the same prompt:
